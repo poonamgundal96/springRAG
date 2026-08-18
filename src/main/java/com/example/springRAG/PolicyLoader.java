@@ -105,7 +105,6 @@ public class PolicyLoader {
 
         }
         catch (Exception e) {
-
             System.err.println(
                     "================================"
             );
