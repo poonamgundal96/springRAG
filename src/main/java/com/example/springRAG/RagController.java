@@ -12,7 +12,6 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 @RequestMapping("/api")
 public class RagController {
-
     private final ChatClient chatClient;
 
     public RagController(
